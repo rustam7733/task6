@@ -14,8 +14,7 @@
             [0,3,6], [2,5,8], [1,4,7],
             [0,4,8], [2,4,6]
         ];
-        public string Winer { get; set; } = "";
-
+        
         public void MakeMove(int index)
         {
             if (GameOver || !string.IsNullOrEmpty(GameBoard[index]))
